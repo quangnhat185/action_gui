@@ -1,0 +1,50 @@
+robot_actions:
+  Chin Hold Pose:
+    action_id: __chin_hold_pose
+    default_duration: 1
+    description: Robot holds chin pose
+  Home Position:
+    action_id: __home
+    default_duration: 1
+    description: Robot returns to home position
+  Clenched Fist Pose:
+    action_id: __clenched_fist_pose
+    default_duration: 1
+    description: Robot shows clenched fist pose
+  Confident Pose:
+    action_id: __confident_pose
+    default_duration: 1
+    description: Robot shows confident pose
+  Double Embrace Pose:
+    action_id: __double_embrace_pose
+    default_duration: 1
+    description: Robot shows double embrace pose
+  Okay Pose:
+    action_id: __okay_pose
+    default_duration: 1
+    description: Robot shows okay pose
+  Show Biceps Pose:
+    action_id: __show_biceps_pose
+    default_duration: 1
+    description: Robot shows biceps pose
+  Salute Pose:
+    action_id: __salute_pose
+    default_duration: 1
+    description: Robot shows salute pose
+  Left Embrace Pose:
+    action_id: __left_embrace_pose
+    default_duration: 1
+    description: Robot shows left embrace pose
+  Right Embrace Pose:
+    action_id: __right_embrace_pose
+    default_duration: 1
+    description: Robot shows right embrace pose
+  Shake hand:
+    action_id: __shake_hand
+    default_duration: 1
+    description: Robot shake hand
+settings:
+  command_timeout: 10
+  grid_columns: 3
+  service_name: /set_robot_action
+  service_type: vr_common_msgs/srv/SetRobotAction
