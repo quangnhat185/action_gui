@@ -43,6 +43,18 @@ robot_actions:
     action_id: __shake_hand
     default_duration: 1
     description: Robot shake hand
+  wave2hand:
+    action_id: __wave2hand
+    default_duration: 1
+    description: Robot wave 2 hands
+  thumbs_up:
+    action_id: __thumbs_up
+    default_duration: 1
+    description: Like
+  fist_bump:
+    action_id: __fist_bump
+    default_duration: 1
+    description: fist_bump  
 settings:
   command_timeout: 10
   grid_columns: 3
